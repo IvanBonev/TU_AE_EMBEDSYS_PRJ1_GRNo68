@@ -3,7 +3,7 @@
 **Технически университет – София | ФЕТТ | Специалност: Автомобилна електроника**  
 **Дисциплина:** Електрически машини и задвижвания (ЕМЗ) – съвместен проект с KOSTAL  
 **Група:** 68  
-**Екип:** Иван Бонев (ФН 941223082, Софтуер разработчик), Никол Тодорова (Хардуерен проектант), Георги Гицев, Тома Хубанов  
+**Екип:** Иван Бонев (ФН 941223082, Софтуер разработчик), Никол Тодорова (ФН 941223021, Хардуерен проектант), Георги Гицев, Тома Хубанов  
 **Релийз / Tag:** `v1.0.0` | **Документация:** [GitHub Wiki](https://github.com/IvanBonev/TU_AE_EMBEDSYS_PRJ1_GRNo68/wiki)
 
 ---
@@ -57,8 +57,16 @@
 .
 ├── README.md                                  # Описание на проекта
 ├── archives/                                  # Готови ZIP архиви по изискванията на курса
-│   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68.zip         # Общи документи (PDF) + kursov68.hex
-│   └── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223082.zip # Индивидуален SW пакет (Иван Бонев)
+│   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68.zip         # Общи документи (PDF) + хардуерна документация + kursov68.hex
+│   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223082.zip # Индивидуален SW пакет (Иван Бонев)
+│   └── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223021.zip # Индивидуален HW пакет (Никол Тодорова)
+├── hardware/                                  # Хардуерен дизайн (KiCad схема, BOM и диаграма)
+│   ├── Untitled Diagram.drawio.html
+│   └── kursova_shema/
+│       ├── Mirror_schematic.kicad_pro
+│       ├── Mirror_schematic.kicad_sch
+│       ├── Mirror_schematic.kicad_prl
+│       └── Mirror_schematic.csv
 ├── firmware/
 │   ├── kursov68.hex                           # Готов компилиран HEX файл за директно зареждане
 │   └── kursov68/                              # Пълен STM32CubeIDE проект
@@ -72,13 +80,17 @@
     │   ├── 01_Rakovodstvo_na_potrebitelya.pdf
     │   ├── 02_Arhitekturen_dizayn.pdf
     │   └── 03_Integracionen_doklad_i_plan.pdf
-    └── individual_Ivan_Bonev/                 # Индивидуални документи (Софтуер разработчик)
-        ├── 01_Detaylen_dizayn_SW_Ivan_Bonev.pdf
-        ├── 02_Testova_specifikaciya_i_rezultati_Ivan_Bonev.pdf
-        ├── 03_Prezentaciya_SW_Ivan_Bonev.pptx
-        ├── 03_Prezentaciya_SW_Ivan_Bonev.pdf
-        ├── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pptx
-        └── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pdf
+    ├── individual_Ivan_Bonev/                 # Индивидуални документи (Софтуер разработчик)
+    │   ├── 01_Detaylen_dizayn_SW_Ivan_Bonev.pdf
+    │   ├── 02_Testova_specifikaciya_i_rezultati_Ivan_Bonev.pdf
+    │   ├── 03_Prezentaciya_SW_Ivan_Bonev.pptx
+    │   ├── 03_Prezentaciya_SW_Ivan_Bonev.pdf
+    │   ├── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pptx
+    │   └── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pdf
+    └── individual_Nikol_Todorova/             # Индивидуални документи (Хардуерен проектант)
+        ├── Техническа документация на хардуер.pdf
+        ├── Kursova_prez.pdf
+        └── Untitled Diagram.drawio.html
 ```
 
 ---

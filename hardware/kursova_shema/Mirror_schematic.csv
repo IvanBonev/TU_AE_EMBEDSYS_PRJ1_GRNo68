@@ -1,0 +1,13 @@
+Reference	Qty	Value	DNP	Exclude from BOM	Exclude from Board	Exclude from Simulation	Exclude from Position Files	Footprint	Datasheet
+RF2	1	Позиция Y					${EXCLUDE_FROM_POS_FILES}		
+RF1	1	Позиция X					${EXCLUDE_FROM_POS_FILES}		
+D1	1	Мигач 12 V					${EXCLUDE_FROM_POS_FILES}		
+PS1	1	Захранване					${EXCLUDE_FROM_POS_FILES}		
+SW1	1	Бутон					${EXCLUDE_FROM_POS_FILES}		
+M2	1	Y (горе/долу)					${EXCLUDE_FROM_POS_FILES}		
+M1	1	X (ляво/дясно)					${EXCLUDE_FROM_POS_FILES}		
+U2,U3	2	VNH7070AS					${EXCLUDE_FROM_POS_FILES}		
+U1	1	NUCLEO-G474RE					${EXCLUDE_FROM_POS_FILES}		
+Q1	1	NPN					${EXCLUDE_FROM_POS_FILES}		
+R3	1	1k					${EXCLUDE_FROM_POS_FILES}		
+R1,R2	2	360R					${EXCLUDE_FROM_POS_FILES}		
