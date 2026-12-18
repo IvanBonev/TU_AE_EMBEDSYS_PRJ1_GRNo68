@@ -83,9 +83,7 @@
     ├── individual_Ivan_Bonev/                 # Индивидуални документи (Софтуер разработчик)
     │   ├── 01_Detaylen_dizayn_SW_Ivan_Bonev.pdf
     │   ├── 02_Testova_specifikaciya_i_rezultati_Ivan_Bonev.pdf
-    │   ├── 03_Prezentaciya_SW_Ivan_Bonev.pptx
     │   ├── 03_Prezentaciya_SW_Ivan_Bonev.pdf
-    │   ├── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pptx
     │   └── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pdf
     └── individual_Nikol_Todorova/             # Индивидуални документи (Хардуерен проектант)
         ├── Техническа документация на хардуер.pdf
