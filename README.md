@@ -85,10 +85,12 @@
     │   ├── 02_Testova_specifikaciya_i_rezultati_Ivan_Bonev.pdf
     │   ├── 03_Prezentaciya_SW_Ivan_Bonev.pdf
     │   └── 04_Prezentaciya_SW_i_Integrator_Ivan_Bonev.pdf
-    └── individual_Nikol_Todorova/             # Индивидуални документи (Хардуерен проектант)
-        ├── Техническа документация на хардуер.pdf
-        ├── Kursova_prez.pdf
-        └── Untitled Diagram.drawio.html
+    ├── individual_Nikol_Todorova/             # Индивидуални документи (Хардуерен проектант)
+    │   ├── Техническа документация на хардуер.pdf
+    │   ├── Kursova_prez.pdf
+    │   └── Untitled Diagram.drawio.html
+    └── individual_Georgi_Gitsev/              # Индивидуални документи (Ръководител)
+        └── Prezentaciya_Rakovoditel_Georgi_Gitsev.pdf
 ```
 
 ---
