@@ -60,7 +60,8 @@
 │   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68.zip         # Общи документи (PDF) + хардуерна документация + kursov68.hex
 │   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223082.zip # Индивидуален SW пакет (Иван Бонев)
 │   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223021.zip # Индивидуален HW пакет (Никол Тодорова)
-│   └── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223074.zip # Индивидуален пакет Ръководител (Георги Гицев)
+│   ├── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223074.zip # Индивидуален пакет Ръководител (Георги Гицев)
+│   └── TU_AE_EMBEDSYS_PRJ1_GRNo68_FNo941223015.zip # Индивидуален пакет Интегратор (Тома Хубанов)
 ├── hardware/                                  # Хардуерен дизайн (KiCad схема, BOM и диаграма)
 │   ├── Untitled Diagram.drawio.html
 │   └── kursova_shema/
@@ -90,8 +91,10 @@
     │   ├── Техническа документация на хардуер.pdf
     │   ├── Kursova_prez.pdf
     │   └── Untitled Diagram.drawio.html
-    └── individual_Georgi_Gitsev/              # Индивидуални документи (Ръководител)
-        └── Prezentaciya_Rakovoditel_Georgi_Gitsev.pdf
+    ├── individual_Georgi_Gitsev/              # Индивидуални документи (Ръководител)
+    │   └── Prezentaciya_Rakovoditel_Georgi_Gitsev.pdf
+    └── individual_Toma_Hubanov/               # Индивидуални документи (Интегратор)
+        └── Prezentaciya_Integrator_Toma_Hubanov.pdf
 ```
 
 ---
